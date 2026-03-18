@@ -1,0 +1,29 @@
+{
+  "active_plan": "/home/lipschitz/Documents/Code/calib_demo/.sisyphus/plans/eye-in-hand-calibration.md",
+  "started_at": "2026-03-18T07:44:10.703Z",
+  "session_ids": [
+    "ses_3003dfc89ffeA0W2lt7UH7Vwzx",
+    "ses_30016b0ebffe0CcwMoqSpPYUfA",
+    "ses_30011e2aeffeEscxd8nAcI5n9I",
+    "ses_30011e2b2ffeXGZo34cZPohaJ8",
+    "ses_3000d5e67ffeuueQqKCTRZux4J",
+    "ses_300090d7affeTngJChIy0jb8al",
+    "ses_300090d7affdG5PnBS919ym50w",
+    "ses_300090d76ffeZLx2A5SFjIJuZn",
+    "ses_300043bddffeUVZuOrJyKRGakD",
+    "ses_30001bd68ffeCqsx46Jkk6T0mm",
+    "ses_2fffb6676ffe6UVzqz23F2ijki",
+    "ses_2fff08a7bffeBy5crstq547MZZ",
+    "ses_2fff08a7effe3e2H1MG5SsEoPF",
+    "ses_2ffece46dffefhzidAL7WRCvCW",
+    "ses_2ffece407ffeRY7ixDl1lnUTRK",
+    "ses_2ffece46dffdVY80iEszQOn8kA",
+    "ses_2ffece46cffe2TD0WzrwJruoyi",
+    "ses_2ffe57b05ffe2dVEW9n59VcrNt",
+    "ses_2ffe0e1f7ffe1COpQOm56pLEri",
+    "ses_2ffe0e18effeB1fzqUzFuDzutH",
+    "ses_2ffe0e1f6ffeDHHKcjHdwNR64q"
+  ],
+  "plan_name": "eye-in-hand-calibration",
+  "agent": "atlas"
+}
